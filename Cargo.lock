@@ -8707,9 +8707,9 @@ dependencies = [
 
 [[package]]
 name = "round-based"
-version = "0.4.2"
+version = "0.4.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a6d1fbfc6a47cc6f0040ba8a13b8290d2a263684a0ac07a747411b645fe3e2e9"
+checksum = "6307b517c2ad183c4fe24d0b432f099ddd7320d921ccf77fe614d980686ec745"
 dependencies = [
  "futures-util",
  "phantom-type",
