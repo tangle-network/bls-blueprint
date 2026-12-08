@@ -2379,9 +2379,9 @@ dependencies = [
 
 [[package]]
 name = "blsful"
-version = "4.2.0"
+version = "4.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c4b29a676e7bcc3b174652d1cfc4a7d2fc7adb0296b89828e5b1c39974d9bf2e"
+checksum = "d5980c3c4849b74d0aa653c69862d3fe20b2a74b1f2999d6e8d60f01cb41e885"
 dependencies = [
  "blstrs_plus",
  "hash2curve",
@@ -2413,9 +2413,9 @@ dependencies = [
 
 [[package]]
 name = "blstrs_plus"
-version = "0.10.0"
+version = "0.10.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "76dcf96786903f9bba66ad90e72fe04b8463115cc09de932de72d4aab63702f9"
+checksum = "41ac6bd0ba9745cc39591eb588e80d669edcd7e1765b637e230177fcd6f637fb"
 dependencies = [
  "arrayref",
  "elliptic-curve 0.14.1",
