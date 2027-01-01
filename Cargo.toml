@@ -20,7 +20,7 @@ libp2p = { version = "0.56", default-features = false }
 serde = { version = "1", features = ["derive"] }
 round-based = { version = "0.4.1", features = ["runtime-tokio", "derive"] }
 thiserror = "2"
-itertools = "0.13"
+itertools = "0.14"
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 tokio = { version = "1", default-features = false, features = ["sync", "rt"] }
